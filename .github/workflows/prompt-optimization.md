@@ -45,7 +45,7 @@ strict: true
 timeout-minutes: 180
 steps:
   - name: Set up Node.js
-    uses: actions/setup-node@v7
+    uses: actions/setup-node@v7.2.0
     with:
       node-version: 24
       cache: npm
@@ -60,7 +60,7 @@ steps:
       path: ~/.ollama
 
   - name: Set up Ollama
-    uses: ai-action/setup-ollama@435e3afb7a5b950ac8868a114712baded7616c24  # v2.0.74
+    uses: ai-action/setup-ollama@4f3986b19ea4d7d986f3d7b16b92a4b9e8fe32ea  # v2.1.23
     with:
       version: 0.33.2
 

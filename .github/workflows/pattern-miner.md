@@ -41,7 +41,7 @@ strict: true
 timeout-minutes: 30
 steps:
   - name: Set up Node.js
-    uses: actions/setup-node@v7
+    uses: actions/setup-node@v7.2.0
     with:
       node-version: 24
       cache: npm
