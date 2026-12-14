@@ -2,36 +2,33 @@
   "id": "skill-pr-reviewer",
   "label": "Skill PR Reviewer",
   "description": "Review pull requests with installed expert skills",
-  "success_rate": 0.3,
+  "success_rate": 1.0,
   "count": 1,
   "recommended_triggers": [
     {
       "type": "pull_request",
       "config": {}
+    },
+    {
+      "type": "reaction",
+      "config": {}
+    },
+    {
+      "type": "slash_command",
+      "config": {}
     }
   ],
-  "recommended_safe_outputs": [
-    "pull-requests"
-  ],
-  "recommended_tools": [
-    "create-pull-request-review-comment"
-  ],
+  "recommended_safe_outputs": [],
+  "recommended_tools": [],
   "timeout_minutes": 15,
-  "prompt_style": "role-rules",
-  "size_range_bytes": [
-    3000,
-    8000
-  ],
+  "prompt_style": null,
+  "size_range_bytes": null,
   "top_repos": [
     {
-      "repo": "tenstorrent/tt-metal",
-      "stars": 1689
+      "repo": "githubnext/gh-cao",
+      "stars": 31
     }
   ],
-  "tips": [
-    "Select skills that match the pull request's change type",
-    "Name the skill that informed each actionable finding",
-    "Review changed lines only and avoid duplicate feedback"
-  ],
+  "tips": [],
   "anti_patterns": []
 }
