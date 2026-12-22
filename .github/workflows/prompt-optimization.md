@@ -60,7 +60,7 @@ steps:
       path: ~/.ollama
 
   - name: Set up Ollama
-    uses: ai-action/setup-ollama@4f3986b19ea4d7d986f3d7b16b92a4b9e8fe32ea  # v2.1.23
+    uses: ai-action/setup-ollama@1ad07a5f1e0a7b85e23443e7c88c641481623286  # v2.1.27
     with:
       version: 0.33.2
 
