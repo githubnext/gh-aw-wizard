@@ -2,19 +2,19 @@
   "id": "custom",
   "label": "Custom",
   "description": "Custom or uncategorized workflow",
-  "success_rate": 0.49,
-  "count": 469,
+  "success_rate": 0.5,
+  "count": 238,
   "recommended_triggers": [
     {
       "type": "schedule",
       "config": {}
     },
     {
-      "type": "issues",
+      "type": "reaction",
       "config": {}
     },
     {
-      "type": "pull_request",
+      "type": "slash_command",
       "config": {}
     }
   ],
@@ -29,23 +29,23 @@
   "top_repos": [
     {
       "repo": "github/gh-aw",
-      "stars": 5194
+      "stars": 5833
     },
     {
       "repo": "githubnext/agentics",
-      "stars": 962
+      "stars": 1088
     },
     {
-      "repo": "github/spec-kit",
-      "stars": 139197
+      "repo": "microsoft/TypeChat",
+      "stars": 8691
     },
     {
-      "repo": "remix-run/react-router",
-      "stars": 56589
+      "repo": "microsoft/aspire",
+      "stars": 6490
     },
     {
-      "repo": "OtterMind/Chat2DB",
-      "stars": 28278
+      "repo": "dotnet/sdk",
+      "stars": 3257
     }
   ],
   "tips": [
@@ -54,10 +54,10 @@
     "Use DO NOT constraints to bound agent behavior \u2014 61% more likely to be healthy"
   ],
   "anti_patterns": [
-    "documentation-audit",
-    "breaking-change-checker",
-    "ai-sdlc-gh-aw-qa-gemini",
-    "csharp-guideline-improver",
-    "news-translate"
+    "doc-freshness",
+    "issue-go-yes",
+    "localize-de",
+    "localize-fr",
+    "localize-es"
   ]
 }

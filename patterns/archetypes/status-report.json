@@ -2,19 +2,19 @@
   "id": "status-report",
   "label": "Status Report",
   "description": "Generate periodic status summaries",
-  "success_rate": 0.45,
-  "count": 81,
+  "success_rate": 0.49,
+  "count": 42,
   "recommended_triggers": [
     {
       "type": "schedule",
       "config": {}
     },
     {
-      "type": "stop-after",
+      "type": "permissions",
       "config": {}
     },
     {
-      "type": "skip-if-match",
+      "type": "cron",
       "config": {}
     }
   ],
@@ -33,23 +33,23 @@
   "top_repos": [
     {
       "repo": "github/gh-aw",
-      "stars": 5194
+      "stars": 5833
     },
     {
       "repo": "githubnext/agentics",
-      "stars": 962
+      "stars": 1088
     },
     {
-      "repo": "taosdata/TDengine",
-      "stars": 25146
+      "repo": "dotnet/skills",
+      "stars": 6560
     },
     {
-      "repo": "rancher/dashboard",
-      "stars": 628
+      "repo": "erigontech/erigon",
+      "stars": 3626
     },
     {
-      "repo": "centminmod/explain-openclaw",
-      "stars": 250
+      "repo": "nearaura/OnmyojiAutoScript",
+      "stars": 683
     }
   ],
   "tips": [
@@ -62,9 +62,9 @@
   ],
   "anti_patterns": [
     "daily-repo-status",
-    "daily-repo-status",
-    "daily-repo-status",
-    "daily-report",
-    "weekly-release"
+    "daily-status",
+    "usability-weekly",
+    "daily-team-status",
+    "weekly-issue-summary"
   ]
 }

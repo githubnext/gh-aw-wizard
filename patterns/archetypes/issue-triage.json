@@ -2,8 +2,8 @@
   "id": "issue-triage",
   "label": "Issue Triage",
   "description": "Classify and label new issues",
-  "success_rate": 0.57,
-  "count": 94,
+  "success_rate": 0.58,
+  "count": 61,
   "recommended_triggers": [
     {
       "type": "issues",
@@ -34,23 +34,23 @@
   "top_repos": [
     {
       "repo": "githubnext/agentics",
-      "stars": 962
+      "stars": 1088
     },
     {
-      "repo": "appwrite/appwrite",
-      "stars": 57493
+      "repo": "microsoft/microsoft-ui-xaml",
+      "stars": 8690
     },
     {
-      "repo": "moeru-ai/airi",
-      "stars": 49619
+      "repo": "opencollective/opencollective",
+      "stars": 2297
     },
     {
-      "repo": "cli/cli",
-      "stars": 46432
+      "repo": "kassambara/ggpubr",
+      "stars": 1285
     },
     {
-      "repo": "taosdata/TDengine",
-      "stars": 25146
+      "repo": "wangzhishou/OneBox",
+      "stars": 1262
     }
   ],
   "tips": [
@@ -59,10 +59,10 @@
     "Use DO NOT constraints (e.g., 'Do NOT close issues') \u2014 61% more likely to be healthy"
   ],
   "anti_patterns": [
-    "issue-triage",
-    "issue-triage",
-    "issue-triage",
+    "auto-label-triage",
     "marketplace-harness-gap-triage",
+    "pr-triage",
+    "triage-learn",
     "issue-triage"
   ]
 }

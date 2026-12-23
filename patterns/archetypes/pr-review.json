@@ -2,19 +2,19 @@
   "id": "pr-review",
   "label": "PR Review",
   "description": "Review pull requests for quality and issues",
-  "success_rate": 0.47,
-  "count": 80,
+  "success_rate": 0.46,
+  "count": 36,
   "recommended_triggers": [
     {
       "type": "pull_request",
       "config": {}
     },
     {
-      "type": "slash_command",
+      "type": "roles",
       "config": {}
     },
     {
-      "type": "schedule",
+      "type": "slash_command",
       "config": {}
     }
   ],
@@ -33,23 +33,23 @@
   "top_repos": [
     {
       "repo": "github/gh-aw",
-      "stars": 5194
+      "stars": 5833
     },
     {
       "repo": "githubnext/agentics",
-      "stars": 962
+      "stars": 1088
     },
     {
-      "repo": "remix-run/react-router",
-      "stars": 56589
+      "repo": "danbooru/danbooru",
+      "stars": 2959
     },
     {
-      "repo": "elastic/kibana",
-      "stars": 21302
+      "repo": "astronomer/dag-factory",
+      "stars": 1468
     },
     {
-      "repo": "pydantic/pydantic-ai",
-      "stars": 20228
+      "repo": "using-system/otelyssey",
+      "stars": 168
     }
   ],
   "tips": [
@@ -58,10 +58,10 @@
     "Include DO NOT constraints to avoid false positive comments"
   ],
   "anti_patterns": [
-    "pr-review",
-    "pull-request-reviewer",
-    "review-tutorial",
-    "macios-reviewer",
-    "pr-docs-reviewer"
+    "factory-review",
+    "planet-feature-haiku-review",
+    "weekly-use-effect-review",
+    "gh-aw-pr-rereview",
+    "architect-review"
   ]
 }
